@@ -1,0 +1,7 @@
+{
+  "builder": "nixpacks",
+  "environment": {
+    "NIXPACKS_NODE_VERSION": "18",
+    "NIXPACKS_NPM_VERSION": "9"
+  }
+}
